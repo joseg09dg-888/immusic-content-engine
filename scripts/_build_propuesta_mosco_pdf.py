@@ -192,7 +192,8 @@ def build():
     rows_roles = [
         ["Parte", "Aporte financiero, creativo y operativo", "Rol en el proyecto"],
         ["IM Music<br/>(Sello / Inversionista)",
-         "Autoría 100% de la letra (neurociencia + jerga paisa). Financiación total del beat, estudio, mezcla y máster (con CH The "
+         "Autoría 100% de la letra (neurociencia + jerga paisa), escrita por José David Galvis Restrepo y David Leonardo López "
+         "Munera. Financiación total del beat, estudio, mezcla y máster (con CH The "
          "Producer). Financiación 100% del video musical oficial. Estrategia y pauta de lanzamiento viral en redes.",
          "Inversionista ejecutivo, compositor y sello titular del lanzamiento."],
         ["Mosco<br/>(Caña Brava)",
@@ -215,13 +216,15 @@ def build():
     el.append(P("Publishing (derechos editoriales &mdash; 100% de la composición musical y lírica)", "H3"))
     rows_pub = [
         ["Titular", "Porcentaje", "Justificación"],
-        ["IM Music / equipo compositor (autoría 100% de letra y concepto)", "60% &ndash; 70%",
+        ["IM Music / José David Galvis Restrepo y David Leonardo López Munera (equipo compositor, autoría 100% de letra y concepto)", "60% &ndash; 70%",
          "Por aportar el 100% de la letra, el concepto creativo y financiar íntegramente el desarrollo de la obra."],
         ["CH The Producer (creación instrumental / beat)", "30% &ndash; 40%",
          "Por la creación musical del beat original (se recomienda 70/30 o 60/40 IM Music / CH The Producer)."],
     ]
     el.append(table_block(rows_pub, [2.6 * inch, 1.0 * inch, 2.8 * inch]))
     el.append(P("Formalizado mediante Split Sheet firmado antes de la entrega de masters. Registro editorial ante SAYCO.", "FooterNote"))
+    el.append(P("Coautores del equipo compositor (letra y concepto): José David Galvis Restrepo, CC 1152445513 &middot; "
+                "David Leonardo López Munera, CC 1017218788.", "FooterNote"))
 
     el.append(P("Máster (derechos fonográficos y explotación audiovisual &mdash; 100% del fonograma)", "H3"))
     rows_master = [

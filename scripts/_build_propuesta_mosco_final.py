@@ -210,7 +210,8 @@ def build():
     tabla_roles = [
         ("Parte", "Aporte financiero, creativo y operativo", "Rol en el proyecto"),
         ("IM Music\n(Sello / Inversionista)",
-         "Autoría 100% de la letra (neurociencia + jerga paisa). Financiación total del beat, estudio, mezcla y máster (con CH The Producer). "
+         "Autoría 100% de la letra (neurociencia + jerga paisa), escrita por José David Galvis Restrepo y David Leonardo López Munera. "
+         "Financiación total del beat, estudio, mezcla y máster (con CH The Producer). "
          "Financiación 100% del video musical oficial. Estrategia y pauta de lanzamiento viral en redes.",
          "Inversionista ejecutivo, compositor y sello titular del lanzamiento."),
         ("Mosco\n(Caña Brava)",
@@ -244,7 +245,7 @@ def build():
     add(doc, "Publishing (derechos editoriales — 100% de la composición musical y lírica)", "Georgia", 11, VIOLETA, True, None, 4)
     tabla_publishing = [
         ("Titular", "Porcentaje", "Justificación"),
-        ("IM Music / equipo compositor (autoría 100% de letra y concepto)", "60% – 70%",
+        ("IM Music / José David Galvis Restrepo y David Leonardo López Munera (equipo compositor, autoría 100% de letra y concepto)", "60% – 70%",
          "Por aportar el 100% de la letra, el concepto creativo y financiar íntegramente el desarrollo de la obra."),
         ("CH The Producer (creación instrumental / beat)", "30% – 40%",
          "Por la creación musical del beat original (se recomienda 70/30 o 60/40 IM Music / CH The Producer)."),
@@ -259,7 +260,8 @@ def build():
                 shade_cell(cell, "5E17EB")
             elif i % 2 == 0:
                 shade_cell(cell, "F2EDE5")
-    add(doc, "Formalizado mediante Split Sheet firmado antes de la entrega de masters. Registro editorial ante SAYCO.", "Georgia", 9, GRIS_FOOTER, False, None, 14)
+    add(doc, "Formalizado mediante Split Sheet firmado antes de la entrega de masters. Registro editorial ante SAYCO.", "Georgia", 9, GRIS_FOOTER, False, None, 4)
+    add(doc, "Coautores del equipo compositor (letra y concepto): José David Galvis Restrepo, CC 1152445513 · David Leonardo López Munera, CC 1017218788.", "Georgia", 9, GRIS_FOOTER, False, None, 14)
 
     add(doc, "Máster (derechos fonográficos y explotación audiovisual — 100% del fonograma)", "Georgia", 11, VIOLETA, True, None, 4)
     tabla_master = [
